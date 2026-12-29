@@ -27,14 +27,12 @@ Repositorio público de presentación de **Alvuo**, plataforma Full Stack de ges
 
 ## Tabla de Contenidos
 
-1. [Video Demostrativo (1080p)](#video-demostrativo-1080p)
-2. [Resumen del Ecosistema](#resumen-del-ecosistema)
-3. [Galería Real del Producto](#galería-real-del-producto)
-4. [Arquitectura General](#arquitectura-general)
-5. [Flujos Técnicos Clave](#flujos-técnicos-clave)
-6. [Stack Tecnológico](#stack-tecnológico)
-7. [Seguridad, Privacidad y Calidad](#seguridad-privacidad-y-calidad)
-8. [Autora y Contacto](#autora-y-contacto)
+1. [Galería Real del Producto](#galería-real-del-producto)
+2. [Arquitectura General](#arquitectura-general)
+3. [Flujos Técnicos Clave](#flujos-técnicos-clave)
+4. [Stack Tecnológico](#stack-tecnológico)
+5. [Seguridad, Privacidad y Calidad](#seguridad-privacidad-y-calidad)
+5. [Autora y Contacto](#autora-y-contacto)
 
 ---
 
@@ -48,8 +46,6 @@ Recorrido animado de **50 segundos (1920x1080, 30 fps)** por la Landing Web en N
   </a>
 </p>
 
-- **Ver online en invideo (16:9 · LinkedIn y Web):** [Abrir video de lanzamiento (1080p)](https://invideo.io/@grimaldi-df3a4c3f/afluo-video-de-lanzamiento/notebook/seq-11.1)
-- **Ver online en invideo (9:16 · TikTok y Reels):** [Abrir versión vertical (1080x1920)](https://invideo.io/@grimaldi-df3a4c3f/afluo-video-de-lanzamiento/notebook/seq-12.1)
 - **Descargar MP4 16:9 (1080p):** [`assets/alvuo-launch-demo-1080p.mp4`](./assets/alvuo-launch-demo-1080p.mp4)
 - **Descargar MP4 9:16 (TikTok/Reels):** [`assets/alvuo-tiktok-reels-9x16.mp4`](./assets/alvuo-tiktok-reels-9x16.mp4)
 
