@@ -12,7 +12,7 @@ Repositorio público de presentación de **Afluo**, plataforma Full Stack de ges
   <a href="https://grimaldi-portfolio-v2-production.up.railway.app/es/projects/afluo">
     <img src="https://img.shields.io/badge/CASO_DE_ESTUDIO_EN_PORTAFOLIO-1C2B5A?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Caso de estudio" />
   </a>
-  <a href="https://invideo.io/@grimaldi-df3a4c3f/afluo-video-de-lanzamiento/notebook/seq-6.1">
+  <a href="https://invideo.io/@grimaldi-df3a4c3f/afluo-video-de-lanzamiento/notebook/seq-9.1">
     <img src="https://img.shields.io/badge/VER_VIDEO_DEMO_1080P-2D68E3?style=for-the-badge&logo=youtube&logoColor=white" alt="Video Demo 1080p" />
   </a>
   <a href="https://www.linkedin.com/in/grimaldisolanot/">
@@ -40,7 +40,7 @@ Repositorio público de presentación de **Afluo**, plataforma Full Stack de ges
 
 ## Video Demostrativo (1080p)
 
-Recorrido animado de **48 segundos (1920x1080, 30 fps)** por la Landing Web en Next.js, la aplicación Android real, el escáner de facturas con Gemini IA, los tableros compartidos en 4 etapas, los reportes contables con gráficas, el Backoffice Administrativo y el checkout de suscripciones con ONVO Pay.
+Recorrido animado de **50 segundos (1920x1080, 30 fps)** por la Landing Web en Next.js, la aplicación Android real, el escáner de facturas con Gemini IA, los tableros compartidos en 4 etapas, los reportes contables con gráficas, el Backoffice Administrativo y el checkout de suscripciones con ONVO Pay.
 
 <p align="center">
   <a href="./assets/afluo-launch-demo-1080p.mp4" title="Ver o descargar video demo de Afluo (1080p MP4)">
@@ -48,7 +48,7 @@ Recorrido animado de **48 segundos (1920x1080, 30 fps)** por la Landing Web en N
   </a>
 </p>
 
-- **Ver online en invideo:** [Abrir video de lanzamiento (1080p)](https://invideo.io/@grimaldi-df3a4c3f/afluo-video-de-lanzamiento/notebook/seq-6.1)
+- **Ver online en invideo:** [Abrir video de lanzamiento (1080p)](https://invideo.io/@grimaldi-df3a4c3f/afluo-video-de-lanzamiento/notebook/seq-9.1)
 - **Descargar archivo MP4 (1080p):** [`assets/afluo-launch-demo-1080p.mp4`](./assets/afluo-launch-demo-1080p.mp4)
 
 ### Acceso rápido por código QR
