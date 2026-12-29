@@ -1,18 +1,18 @@
 <p align="center">
-  <img src="./assets/afluo-hero-banner.svg" alt="Afluo" width="100%" />
+  <img src="./assets/alvuo-hero-banner.svg" alt="Alvuo" width="100%" />
 </p>
 
-# Afluo · Showcase de Producto y Arquitectura
+# Alvuo · Showcase de Producto y Arquitectura
 
-Repositorio público de presentación de **Afluo**, plataforma Full Stack de gestión, captura inteligente y análisis de gastos personales y colaborativos.
+Repositorio público de presentación de **Alvuo**, plataforma Full Stack de gestión, captura inteligente y análisis de gastos personales y colaborativos.
 
 > **Código fuente privado:** El monorepo con el código fuente completo (`apps/api`, `apps/web`, `apps/admin`, `apps/mobile` y `packages/*`) se mantiene en un repositorio privado para proteger la propiedad intelectual del proyecto. El acceso está disponible bajo solicitud para revisiones técnicas, evaluaciones académicas o procesos de reclutamiento.
 
 <p align="center">
-  <a href="https://grimaldi-portfolio-v2-production.up.railway.app/es/projects/afluo">
+  <a href="https://grimaldi-portfolio-v2-production.up.railway.app/es/projects/alvuo">
     <img src="https://img.shields.io/badge/CASO_DE_ESTUDIO_EN_PORTAFOLIO-1C2B5A?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Caso de estudio" />
   </a>
-  <a href="https://invideo.io/@grimaldi-df3a4c3f/afluo-video-de-lanzamiento/notebook/seq-9.1">
+  <a href="https://invideo.io/@grimaldi-df3a4c3f/afluo-video-de-lanzamiento/notebook/seq-11.1">
     <img src="https://img.shields.io/badge/VER_VIDEO_DEMO_1080P-2D68E3?style=for-the-badge&logo=youtube&logoColor=white" alt="Video Demo 1080p" />
   </a>
   <a href="https://www.linkedin.com/in/grimaldisolanot/">
@@ -43,21 +43,23 @@ Repositorio público de presentación de **Afluo**, plataforma Full Stack de ges
 Recorrido animado de **50 segundos (1920x1080, 30 fps)** por la Landing Web en Next.js, la aplicación Android real, el escáner de facturas con Gemini IA, los tableros compartidos en 4 etapas, los reportes contables con gráficas, el Backoffice Administrativo y el checkout de suscripciones con ONVO Pay.
 
 <p align="center">
-  <a href="./assets/afluo-launch-demo-1080p.mp4" title="Ver o descargar video demo de Afluo (1080p MP4)">
-    <img src="./assets/afluo-video-poster.png" alt="Video demostrativo de Afluo 1080p" width="100%" />
+  <a href="./assets/alvuo-launch-demo-1080p.mp4" title="Ver o descargar video demo de Alvuo (1080p MP4)">
+    <img src="./assets/alvuo-video-poster.png" alt="Video demostrativo de Alvuo 1080p" width="100%" />
   </a>
 </p>
 
-- **Ver online en invideo:** [Abrir video de lanzamiento (1080p)](https://invideo.io/@grimaldi-df3a4c3f/afluo-video-de-lanzamiento/notebook/seq-9.1)
-- **Descargar archivo MP4 (1080p):** [`assets/afluo-launch-demo-1080p.mp4`](./assets/afluo-launch-demo-1080p.mp4)
+- **Ver online en invideo (16:9 · LinkedIn y Web):** [Abrir video de lanzamiento (1080p)](https://invideo.io/@grimaldi-df3a4c3f/afluo-video-de-lanzamiento/notebook/seq-11.1)
+- **Ver online en invideo (9:16 · TikTok y Reels):** [Abrir versión vertical (1080x1920)](https://invideo.io/@grimaldi-df3a4c3f/afluo-video-de-lanzamiento/notebook/seq-12.1)
+- **Descargar MP4 16:9 (1080p):** [`assets/alvuo-launch-demo-1080p.mp4`](./assets/alvuo-launch-demo-1080p.mp4)
+- **Descargar MP4 9:16 (TikTok/Reels):** [`assets/alvuo-tiktok-reels-9x16.mp4`](./assets/alvuo-tiktok-reels-9x16.mp4)
 
 ### Acceso rápido por código QR
 
 Escanea desde cualquier teléfono para abrir directamente el caso de estudio interactivo en el portafolio:
 
 <p align="center">
-  <a href="https://grimaldi-portfolio-v2-production.up.railway.app/es/projects/afluo" title="Abrir caso de estudio de Afluo">
-    <img src="./assets/afluo-qr-portfolio.svg" alt="Código QR hacia el caso de estudio de Afluo" width="210" />
+  <a href="https://grimaldi-portfolio-v2-production.up.railway.app/es/projects/alvuo" title="Abrir caso de estudio de Alvuo">
+    <img src="./assets/alvuo-qr-portfolio.svg" alt="Código QR hacia el caso de estudio de Alvuo" width="210" />
   </a>
 </p>
 
@@ -65,12 +67,12 @@ Escanea desde cualquier teléfono para abrir directamente el caso de estudio int
 
 ## Resumen del Ecosistema
 
-Afluo está estructurado internamente como un **monorepo en TypeScript** compuesto por **4 aplicaciones desacopladas** y **5 paquetes compartidos** (`contracts`, `database`, `designTokens`, `uiWeb` y `config`):
+Alvuo está estructurado internamente como un **monorepo en TypeScript** compuesto por **4 aplicaciones desacopladas** y **5 paquetes compartidos** (`contracts`, `database`, `designTokens`, `uiWeb` y `config`):
 
 | Superficie | Tecnología | Responsabilidad principal |
 | :--- | :--- | :--- |
 | **App Móvil Android** | React Native + Expo Router | Inicio y resumen en CRC/USD, Google Sign-In, escáner IA de recibos/PDFs, bóveda de facturas (Lista y Galería), metas de ahorro con comprobantes y retiros, tableros compartidos y exportación contable. |
-| **Web Pública** | Next.js 15 + Tailwind CSS v4 | Sitio de producto con modo claro/oscuro, mockups sincronizados con la app real, descarga verificada de APK (SHA-256), catálogo de planes con checkout ONVO Pay, reseñas moderadas y soporte (`AFL-*`). |
+| **Web Pública** | Next.js 15 + Tailwind CSS v4 | Sitio de producto con modo claro/oscuro, mockups sincronizados con la app real, descarga verificada de APK (SHA-256), catálogo de planes con checkout ONVO Pay, reseñas moderadas y soporte. |
 | **Backoffice Admin** | Next.js 15 + Tailwind CSS v4 | Panel operativo con acceso 2FA, dashboard ejecutivo, mapa de calor horario de gasto, monitor de consumo y latencia de IA, gestión de usuarios con RBAC, soporte, reseñas y auditoría inmutable. |
 | **API Backend** | Fastify v5 + Prisma + PostgreSQL 16 | API REST v1 modular (12 dominios), validación estricta con Zod, OCR con Google Gemini API, deduplicación SHA-256, enlaces firmados HMAC, reportes Excel/PDF/SVG y webhooks ONVO Pay. |
 
@@ -82,26 +84,26 @@ Afluo está estructurado internamente como un **monorepo en TypeScript** compues
 
 | Hero y Mockup Vivo | Flujo en 3 Pasos | Planes y ONVO Pay |
 | :---: | :---: | :---: |
-| <img src="./assets/afluo-hero.png" alt="Landing Hero Afluo" width="100%" /> | <img src="./assets/afluo-how-it-works.png" alt="Cómo funciona Afluo" width="100%" /> | <img src="./assets/afluo-plans.png" alt="Planes Afluo ONVO Pay" width="100%" /> |
+| <img src="./assets/alvuo-hero.png" alt="Landing Hero Alvuo" width="100%" /> | <img src="./assets/alvuo-how-it-works.png" alt="Cómo funciona Alvuo" width="100%" /> | <img src="./assets/alvuo-plans.png" alt="Planes Alvuo ONVO Pay" width="100%" /> |
 
 ### 2. Aplicación Móvil Android (React Native + Expo)
 
 | Inicio y Metas | Captura IA y Auto Pay | Tableros Compartidos | Reportes Contables |
 | :---: | :---: | :---: | :---: |
-| <img src="./assets/afluo-mobile-home.jpg" alt="Inicio y Metas" width="210" /> | <img src="./assets/afluo-mobile-capture.jpg" alt="Captura Inteligente" width="210" /> | <img src="./assets/afluo-mobile-boards.jpg" alt="Tableros Compartidos" width="210" /> | <img src="./assets/afluo-mobile-reports.jpg" alt="Reportes y Anillos" width="210" /> |
+| <img src="./assets/alvuo-mobile-home.jpg" alt="Inicio y Metas" width="210" /> | <img src="./assets/alvuo-mobile-capture.jpg" alt="Captura Inteligente" width="210" /> | <img src="./assets/alvuo-mobile-boards.jpg" alt="Tableros Compartidos" width="210" /> | <img src="./assets/alvuo-mobile-reports.jpg" alt="Reportes y Anillos" width="210" /> |
 
 ### 3. Backoffice Administrativo y Pagos en Costa Rica
 
 | Monitor IA, Latencia y Mapa de Calor | Checkout de Suscripciones ONVO Pay |
 | :---: | :---: |
-| <img src="./assets/afluo-admin-monitor.jpg" alt="Backoffice Admin Afluo" width="100%" /> | <img src="./assets/afluo-onvo-checkout.png" alt="Checkout ONVO Pay" width="100%" /> |
+| <img src="./assets/alvuo-admin-monitor.jpg" alt="Backoffice Admin Alvuo" width="100%" /> | <img src="./assets/alvuo-onvo-checkout.png" alt="Checkout ONVO Pay" width="100%" /> |
 
 ---
 
 ## Arquitectura General
 
 <p align="center">
-  <img src="./assets/afluo-ecosystem-overview.svg" alt="Arquitectura del Ecosistema Afluo" width="100%" />
+  <img src="./assets/alvuo-ecosystem-overview.svg" alt="Arquitectura del Ecosistema Alvuo" width="100%" />
 </p>
 
 ```mermaid
@@ -172,7 +174,7 @@ stateDiagram-v2
 - **Cumplimiento legal:** Diseñado conforme a la **Ley N.º 8968 de Costa Rica** y principios **GDPR**, incluyendo consentimientos granulares y derechos **ARCO** (exportación y eliminación/anonimización de cuenta).
 - **Seguridad administrativa:** Acceso 2FA en Backoffice, control de acceso basado en roles (**RBAC**) y bitácora inmutable de auditoría (`audit_logs`).
 - **Archivos privados:** Comprobantes y reportes almacenados fuera de acceso público, entregados únicamente mediante enlaces temporales firmados.
-- **Verificación técnica:** 0 errores de TypeScript en las 4 aplicaciones y 14/14 pruebas de integración aprobadas en API.
+- **Verificación técnica:** 0 errores de TypeScript en las 4 aplicaciones y pruebas de integración automatizadas en API.
 
 ---
 
@@ -181,7 +183,7 @@ stateDiagram-v2
 **Grimaldi Lucia Solano Tijerino**  
 Estudiante de último año de Informática Empresarial, Universidad de Costa Rica (Heredia, Costa Rica).
 
-- **Portafolio (Caso de Estudio):** [grimaldi-portfolio-v2-production.up.railway.app/es/projects/afluo](https://grimaldi-portfolio-v2-production.up.railway.app/es/projects/afluo)
+- **Portafolio (Caso de Estudio):** [grimaldi-portfolio-v2-production.up.railway.app/es/projects/alvuo](https://grimaldi-portfolio-v2-production.up.railway.app/es/projects/alvuo)
 - **LinkedIn:** [linkedin.com/in/grimaldisolanot](https://www.linkedin.com/in/grimaldisolanot/)
 - **GitHub:** [@guriSan25](https://github.com/guriSan25)
 - **Correo:** solanogrimaldi09@gmail.com
