@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="470" viewBox="0 0 1200 470" role="img" aria-label="Arquitectura general del ecosistema Afluo">
+  <defs>
+    <linearGradient id="canvasBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f5f9ff"/>
+      <stop offset="100%" stop-color="#e8f1fe"/>
+    </linearGradient>
+    <linearGradient id="apiGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1c2b5a"/>
+      <stop offset="100%" stop-color="#2d68e3"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="470" rx="24" fill="url(#canvasBg)"/>
+
+  <!-- Title -->
+  <text x="48" y="52" fill="#1c2b5a" font-size="22" font-weight="800" font-family="Inter, Segoe UI, Arial, sans-serif">Mapa de Superficies, API y Servicios Externos</text>
+  <text x="48" y="76" fill="#475569" font-size="13" font-family="Inter, Segoe UI, Arial, sans-serif">Todas las aplicaciones comparten contratos Zod (@afluo/contracts) y sistema de diseño (@afluo/design-tokens).</text>
+
+  <!-- Column 1: Client Surfaces -->
+  <text x="48" y="114" fill="#2d68e3" font-size="11" font-weight="800" font-family="Inter, Segoe UI, Arial, sans-serif" letter-spacing="0.8">CLIENTES (APPS)</text>
+
+  <rect x="48" y="128" width="286" height="92" rx="18" fill="#ffffff" stroke="#d4e4fc"/>
+  <text x="68" y="158" fill="#1c2b5a" font-size="15" font-weight="800" font-family="Inter, Segoe UI, Arial, sans-serif">App Móvil (apps/mobile)</text>
+  <text x="68" y="179" fill="#475569" font-size="12" font-family="Inter, Segoe UI, Arial, sans-serif">React Native · Expo SDK 58 · Android</text>
+  <text x="68" y="199" fill="#2d68e3" font-size="11.5" font-weight="600" font-family="Inter, Segoe UI, Arial, sans-serif">Cámara OCR · Tableros · Bóveda · Metas</text>
+
+  <rect x="48" y="236" width="286" height="92" rx="18" fill="#ffffff" stroke="#d4e4fc"/>
+  <text x="68" y="266" fill="#1c2b5a" font-size="15" font-weight="800" font-family="Inter, Segoe UI, Arial, sans-serif">Web Pública (apps/web · :3000)</text>
+  <text x="68" y="287" fill="#475569" font-size="12" font-family="Inter, Segoe UI, Arial, sans-serif">Next.js 15 · Tailwind CSS v4</text>
+  <text x="68" y="307" fill="#2d68e3" font-size="11.5" font-weight="600" font-family="Inter, Segoe UI, Arial, sans-serif">Planes ONVO · Reseñas · Soporte · Legal</text>
+
+  <rect x="48" y="344" width="286" height="92" rx="18" fill="#ffffff" stroke="#d4e4fc"/>
+  <text x="68" y="374" fill="#1c2b5a" font-size="15" font-weight="800" font-family="Inter, Segoe UI, Arial, sans-serif">Backoffice Admin (apps/admin · :3001)</text>
+  <text x="68" y="395" fill="#475569" font-size="12" font-family="Inter, Segoe UI, Arial, sans-serif">Next.js 15 · Login + 2FA + RBAC</text>
+  <text x="68" y="415" fill="#2d68e3" font-size="11.5" font-weight="600" font-family="Inter, Segoe UI, Arial, sans-serif">Dashboard · Monitor IA · Usuarios · Auditoría</text>
+
+  <!-- Arrows Clients -> API -->
+  <g stroke="#2d68e3" stroke-width="2" fill="none">
+    <path d="M334 174 C385 174 385 260 434 260"/>
+    <path d="M334 282 L434 282"/>
+    <path d="M334 390 C385 390 385 304 434 304"/>
+  </g>
+
+  <!-- Column 2: Central API -->
+  <text x="436" y="114" fill="#2d68e3" font-size="11" font-weight="800" font-family="Inter, Segoe UI, Arial, sans-serif" letter-spacing="0.8">NÚCLEO BACKEND</text>
+
+  <rect x="436" y="128" width="328" height="308" rx="22" fill="url(#apiGrad)"/>
+  <text x="462" y="164" fill="#ffffff" font-size="18" font-weight="800" font-family="Inter, Segoe UI, Arial, sans-serif">Afluo API (apps/api · :4000)</text>
+  <text x="462" y="186" fill="#c1dcfc" font-size="12" font-family="Inter, Segoe UI, Arial, sans-serif">Fastify v5 · TypeScript · OpenAPI / Swagger</text>
+
+  <g fill="#ffffff" fill-opacity="0.12" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="12">
+    <rect x="462" y="206" width="276" height="34" rx="10"/>
+    <text x="476" y="227" fill="#ffffff" font-weight="600">authSecurity · JWT · 2FA · Google OAuth</text>
+
+    <rect x="462" y="248" width="276" height="34" rx="10"/>
+    <text x="476" y="269" fill="#ffffff" font-weight="600">expenseLedger · expenseCapture · SHA-256</text>
+
+    <rect x="462" y="290" width="276" height="34" rx="10"/>
+    <text x="476" y="311" fill="#ffffff" font-weight="600">sharedBoards · goalsAnalytics · PDF/XLSX</text>
+
+    <rect x="462" y="332" width="276" height="34" rx="10"/>
+    <text x="476" y="353" fill="#ffffff" font-weight="600">billingPlans · aiAssistant · notifications</text>
+
+    <rect x="462" y="374" width="276" height="34" rx="10"/>
+    <text x="476" y="395" fill="#ffffff" font-weight="600">adminGovernance · auditLogs · support</text>
+  </g>
+
+  <!-- Arrows API -> Data & External -->
+  <g stroke="#2d68e3" stroke-width="2" fill="none">
+    <path d="M764 210 C814 210 814 174 862 174"/>
+    <path d="M764 282 L862 282"/>
+    <path d="M764 354 C814 354 814 390 862 390"/>
+  </g>
+
+  <!-- Column 3: Data & External Integrations -->
+  <text x="864" y="114" fill="#2d68e3" font-size="11" font-weight="800" font-family="Inter, Segoe UI, Arial, sans-serif" letter-spacing="0.8">DATOS E INTEGRACIONES</text>
+
+  <rect x="864" y="128" width="288" height="92" rx="18" fill="#ffffff" stroke="#d4e4fc"/>
+  <text x="884" y="158" fill="#1c2b5a" font-size="15" font-weight="800" font-family="Inter, Segoe UI, Arial, sans-serif">Persistencia (Docker)</text>
+  <text x="884" y="179" fill="#475569" font-size="12" font-family="Inter, Segoe UI, Arial, sans-serif">PostgreSQL 16 (:5433) · Redis 7 (:6379)</text>
+  <text x="884" y="199" fill="#0f766e" font-size="11.5" font-weight="600" font-family="Inter, Segoe UI, Arial, sans-serif">Prisma ORM · Storage Privado Firmado</text>
+
+  <rect x="864" y="236" width="288" height="92" rx="18" fill="#ffffff" stroke="#d4e4fc"/>
+  <text x="884" y="266" fill="#1c2b5a" font-size="15" font-weight="800" font-family="Inter, Segoe UI, Arial, sans-serif">Servicios de IA y Correo</text>
+  <text x="884" y="287" fill="#475569" font-size="12" font-family="Inter, Segoe UI, Arial, sans-serif">Google Gemini API · Mailpit / SMTP</text>
+  <text x="884" y="307" fill="#2d68e3" font-size="11.5" font-weight="600" font-family="Inter, Segoe UI, Arial, sans-serif">OCR de recibos · Invitaciones · OTP 2FA</text>
+
+  <rect x="864" y="344" width="288" height="92" rx="18" fill="#ffffff" stroke="#d4e4fc"/>
+  <text x="884" y="374" fill="#1c2b5a" font-size="15" font-weight="800" font-family="Inter, Segoe UI, Arial, sans-serif">Pagos e Identidad</text>
+  <text x="884" y="395" fill="#475569" font-size="12" font-family="Inter, Segoe UI, Arial, sans-serif">ONVO Pay (CR) · Google OAuth 2.0</text>
+  <text x="884" y="415" fill="#0f766e" font-size="11.5" font-weight="600" font-family="Inter, Segoe UI, Arial, sans-serif">Tarjeta · SINPE Móvil · Webhooks</text>
+</svg>
